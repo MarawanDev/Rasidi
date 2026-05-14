@@ -1,0 +1,1423 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سياسة الخصوصية - تطبيق رصيدي | Rasidi Privacy Policy</title>
+
+    <!-- Google Fonts: Tajawal for Arabic, Space Grotesk for English -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-deep: #04060f;
+            --bg-card: rgba(14, 16, 40, 0.55);
+            --bg-card-hover: rgba(20, 22, 55, 0.7);
+            --border-card: rgba(255, 255, 255, 0.08);
+            --border-glow: rgba(0, 212, 255, 0.25);
+            --accent-cyan: #00d4ff;
+            --accent-purple: #a855f7;
+            --accent-gold: #f59e0b;
+            --accent-rose: #f472b6;
+            --text-primary: #e8ecf4;
+            --text-secondary: #b0b8cc;
+            --text-muted: #7a8299;
+            --radius-lg: 20px;
+            --radius-md: 14px;
+            --radius-sm: 10px;
+            --transition: 0.35s cubic-bezier(0.25, 0.8, 0.25, 1.2);
+            --font-ar: 'Tajawal', sans-serif;
+            --font-en: 'Space Grotesk', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scrollbar-width: thin;
+            scrollbar-color: rgba(0, 212, 255, 0.3) transparent;
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(0, 212, 255, 0.3);
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(0, 212, 255, 0.6);
+        }
+
+        body {
+            font-family: var(--font-ar);
+            background: var(--bg-deep);
+            color: var(--text-primary);
+            min-height: 100vh;
+            overflow-x: hidden;
+            line-height: 1.75;
+            position: relative;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* ============ STARFIELD CANVAS ============ */
+        #starfield {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        /* ============ NEBULA GLOWS ============ */
+        .nebula {
+            position: fixed;
+            border-radius: 50%;
+            filter: blur(180px);
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.35;
+            animation: nebulaPulse 8s ease-in-out infinite;
+        }
+        .nebula-1 {
+            width: 700px;
+            height: 700px;
+            background: radial-gradient(circle, rgba(0, 180, 255, 0.25) 0%, transparent 70%);
+            top: -15%;
+            left: -10%;
+            animation-delay: 0s;
+        }
+        .nebula-2 {
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(160, 80, 255, 0.22) 0%, transparent 70%);
+            bottom: -10%;
+            right: -8%;
+            animation-delay: 4s;
+        }
+        .nebula-3 {
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(255, 180, 50, 0.12) 0%, transparent 70%);
+            top: 50%;
+            left: 40%;
+            animation-delay: 2s;
+        }
+
+        @keyframes nebulaPulse {
+            0%,
+            100% {
+                transform: scale(1);
+                opacity: 0.35;
+            }
+            25% {
+                transform: scale(1.15);
+                opacity: 0.5;
+            }
+            50% {
+                transform: scale(0.95);
+                opacity: 0.28;
+            }
+            75% {
+                transform: scale(1.1);
+                opacity: 0.45;
+            }
+        }
+
+        /* ============ FLOATING ORBS ============ */
+        .floating-orb {
+            position: fixed;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 0;
+            animation: floatOrb 12s ease-in-out infinite;
+        }
+        .orb-1 {
+            width: 18px;
+            height: 18px;
+            background: rgba(0, 212, 255, 0.6);
+            box-shadow: 0 0 40px rgba(0, 212, 255, 0.7), 0 0 80px rgba(0, 212, 255, 0.3);
+            top: 18%;
+            left: 12%;
+            animation-delay: 0s;
+        }
+        .orb-2 {
+            width: 12px;
+            height: 12px;
+            background: rgba(168, 85, 247, 0.65);
+            box-shadow: 0 0 35px rgba(168, 85, 247, 0.7), 0 0 70px rgba(168, 85, 247, 0.3);
+            top: 65%;
+            right: 15%;
+            animation-delay: 3s;
+        }
+        .orb-3 {
+            width: 22px;
+            height: 22px;
+            background: rgba(245, 158, 11, 0.5);
+            box-shadow: 0 0 45px rgba(245, 158, 11, 0.6), 0 0 90px rgba(245, 158, 11, 0.25);
+            top: 35%;
+            left: 60%;
+            animation-delay: 6s;
+        }
+        .orb-4 {
+            width: 10px;
+            height: 10px;
+            background: rgba(244, 114, 182, 0.6);
+            box-shadow: 0 0 30px rgba(244, 114, 182, 0.6);
+            bottom: 22%;
+            left: 25%;
+            animation-delay: 9s;
+        }
+
+        @keyframes floatOrb {
+            0%,
+            100% {
+                transform: translateY(0) translateX(0) scale(1);
+            }
+            20% {
+                transform: translateY(-40px) translateX(25px) scale(1.3);
+            }
+            40% {
+                transform: translateY(-15px) translateX(-20px) scale(0.85);
+            }
+            60% {
+                transform: translateY(-50px) translateX(10px) scale(1.2);
+            }
+            80% {
+                transform: translateY(-5px) translateX(-30px) scale(0.9);
+            }
+        }
+
+        /* ============ MAIN CONTENT WRAPPER ============ */
+        .main-wrapper {
+            position: relative;
+            z-index: 1;
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 20px 24px 60px;
+        }
+
+        /* ============ NAVIGATION ============ */
+        .nav-bar {
+            position: sticky;
+            top: 16px;
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding: 14px 20px;
+            background: rgba(10, 12, 30, 0.7);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border: 1px solid var(--border-card);
+            border-radius: 50px;
+            margin-bottom: 36px;
+            box-shadow: 0 8px 40px rgba(0, 0, 0, 0.4);
+            transition: var(--transition);
+        }
+        .nav-bar:hover {
+            border-color: var(--border-glow);
+            box-shadow: 0 8px 50px rgba(0, 180, 255, 0.15), 0 0 0 1px rgba(0, 212, 255, 0.1);
+        }
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--text-primary);
+            text-decoration: none;
+            letter-spacing: -0.3px;
+        }
+        .nav-logo .logo-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, var(--accent-cyan), var(--accent-purple));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            box-shadow: 0 4px 20px rgba(0, 180, 255, 0.35);
+        }
+        .lang-toggle {
+            display: flex;
+            gap: 4px;
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 40px;
+            padding: 4px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .lang-btn {
+            padding: 8px 18px;
+            border-radius: 40px;
+            border: none;
+            cursor: pointer;
+            font-family: var(--font-en);
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: var(--transition);
+            background: transparent;
+            color: var(--text-muted);
+            letter-spacing: 0.3px;
+            white-space: nowrap;
+        }
+        .lang-btn.active {
+            background: linear-gradient(135deg, rgba(0, 212, 255, 0.2), rgba(168, 85, 247, 0.2));
+            color: #fff;
+            box-shadow: 0 2px 12px rgba(0, 180, 255, 0.25);
+        }
+        .lang-btn:hover:not(.active) {
+            color: var(--text-secondary);
+            background: rgba(255, 255, 255, 0.04);
+        }
+
+        /* ============ HERO SECTION ============ */
+        .hero {
+            text-align: center;
+            padding: 40px 20px 50px;
+            position: relative;
+        }
+        .hero-badge {
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 40px;
+            background: rgba(0, 212, 255, 0.1);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            color: var(--accent-cyan);
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            margin-bottom: 16px;
+        }
+        .hero h1 {
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #ffffff 0%, #c8d6e5 40%, var(--accent-cyan) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.3;
+        }
+        .hero .subtitle {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            max-width: 550px;
+            margin: 0 auto;
+            font-weight: 400;
+        }
+        .hero .app-version {
+            display: inline-block;
+            margin-top: 8px;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            background: rgba(255, 255, 255, 0.03);
+            padding: 4px 12px;
+            border-radius: 20px;
+        }
+
+        /* ============ SUMMARY BOX ============ */
+        .summary-box {
+            background: var(--bg-card);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-lg);
+            padding: 28px 30px;
+            margin-bottom: 40px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 12px 50px rgba(0, 0, 0, 0.35);
+            transition: var(--transition);
+        }
+        .summary-box:hover {
+            border-color: var(--border-glow);
+            box-shadow: 0 16px 60px rgba(0, 180, 255, 0.12), 0 0 0 1px rgba(0, 212, 255, 0.08);
+        }
+        .summary-box::before {
+            content: '';
+            position: absolute;
+            top: -60px;
+            right: -60px;
+            width: 180px;
+            height: 180px;
+            background: radial-gradient(circle, rgba(0, 212, 255, 0.08) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .summary-box .summary-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: var(--accent-cyan);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            position: relative;
+            z-index: 1;
+        }
+        .summary-box .summary-title .icon-shield {
+            font-size: 1.5rem;
+        }
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 14px;
+            position: relative;
+            z-index: 1;
+        }
+        .summary-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 12px 14px;
+            background: rgba(255, 255, 255, 0.025);
+            border-radius: var(--radius-sm);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            transition: var(--transition);
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+        .summary-item:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(255, 255, 255, 0.1);
+        }
+        .summary-item .s-icon {
+            flex-shrink: 0;
+            font-size: 1.3rem;
+            margin-top: 1px;
+        }
+        .summary-item .s-icon.green {
+            color: #34d399;
+        }
+        .summary-item .s-icon.cyan {
+            color: var(--accent-cyan);
+        }
+        .summary-item .s-icon.purple {
+            color: var(--accent-purple);
+        }
+        .summary-item .s-icon.gold {
+            color: var(--accent-gold);
+        }
+        .summary-item .s-icon.rose {
+            color: var(--accent-rose);
+        }
+
+        /* ============ CONTENT CARDS ============ */
+        .content-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-lg);
+            padding: 30px 32px;
+            margin-bottom: 22px;
+            transition: var(--transition);
+            position: relative;
+            box-shadow: 0 8px 35px rgba(0, 0, 0, 0.3);
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.7s ease forwards;
+        }
+        .content-card:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+        .content-card:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+        .content-card:nth-child(3) {
+            animation-delay: 0.3s;
+        }
+        .content-card:nth-child(4) {
+            animation-delay: 0.4s;
+        }
+        .content-card:nth-child(5) {
+            animation-delay: 0.5s;
+        }
+        .content-card:nth-child(6) {
+            animation-delay: 0.6s;
+        }
+        .content-card:nth-child(7) {
+            animation-delay: 0.7s;
+        }
+        .content-card:nth-child(8) {
+            animation-delay: 0.8s;
+        }
+        .content-card:nth-child(9) {
+            animation-delay: 0.9s;
+        }
+        .content-card:nth-child(10) {
+            animation-delay: 1s;
+        }
+        .content-card:nth-child(11) {
+            animation-delay: 1.1s;
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .content-card:hover {
+            border-color: var(--border-glow);
+            box-shadow: 0 14px 55px rgba(0, 180, 255, 0.1), 0 0 0 1px rgba(0, 212, 255, 0.06);
+            transform: translateY(-3px);
+        }
+        .content-card .card-number {
+            position: absolute;
+            top: 16px;
+            right: 20px;
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: rgba(255, 255, 255, 0.03);
+            pointer-events: none;
+            line-height: 1;
+            font-family: var(--font-en);
+        }
+        .content-card h2 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: #fff;
+            letter-spacing: -0.2px;
+            position: relative;
+            z-index: 1;
+        }
+        .content-card h3 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            margin: 18px 0 8px;
+            color: var(--text-primary);
+        }
+        .content-card p {
+            color: var(--text-secondary);
+            margin-bottom: 10px;
+            font-size: 0.95rem;
+            position: relative;
+            z-index: 1;
+        }
+        .content-card ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0;
+            position: relative;
+            z-index: 1;
+        }
+        .content-card ul li {
+            padding: 6px 0 6px 8px;
+            color: var(--text-secondary);
+            font-size: 0.93rem;
+            position: relative;
+            padding-right: 24px;
+        }
+        .content-card ul li::before {
+            content: '';
+            position: absolute;
+            right: 0;
+            top: 13px;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--accent-cyan);
+            box-shadow: 0 0 8px rgba(0, 212, 255, 0.5);
+        }
+        .highlight-box {
+            background: rgba(0, 212, 255, 0.06);
+            border: 1px solid rgba(0, 212, 255, 0.15);
+            border-radius: var(--radius-sm);
+            padding: 16px 18px;
+            margin: 14px 0;
+            position: relative;
+            z-index: 1;
+        }
+        .highlight-box.warning {
+            background: rgba(245, 158, 11, 0.06);
+            border-color: rgba(245, 158, 11, 0.2);
+        }
+        .highlight-box code {
+            background: rgba(255, 255, 255, 0.06);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-family: 'Space Grotesk', monospace;
+            font-size: 0.85rem;
+            color: var(--accent-cyan);
+        }
+
+        /* ============ APP STORE SUMMARY SECTION ============ */
+        .appstore-summary {
+            background: linear-gradient(135deg, rgba(0, 180, 255, 0.08), rgba(168, 85, 247, 0.08));
+            border: 1px solid rgba(168, 85, 247, 0.2);
+            border-radius: var(--radius-lg);
+            padding: 28px 30px;
+            margin: 40px 0 22px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 12px 45px rgba(0, 0, 0, 0.3);
+        }
+        .appstore-summary::after {
+            content: '';
+            position: absolute;
+            bottom: -40px;
+            left: -40px;
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(168, 85, 247, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .appstore-summary h2 {
+            color: var(--accent-purple);
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 14px;
+            position: relative;
+            z-index: 1;
+        }
+        .appstore-summary .store-badge {
+            display: inline-block;
+            padding: 5px 14px;
+            border-radius: 20px;
+            background: rgba(168, 85, 247, 0.15);
+            color: var(--accent-purple);
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            letter-spacing: 0.5px;
+        }
+        .appstore-summary .summary-text {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: var(--radius-sm);
+            padding: 18px 20px;
+            font-family: 'Space Grotesk', monospace;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            position: relative;
+            z-index: 1;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            white-space: pre-wrap;
+            word-break: break-word;
+        }
+
+        /* ============ FOOTER ============ */
+        .site-footer {
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            position: relative;
+            z-index: 1;
+        }
+        .site-footer .footer-bilingual {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            align-items: center;
+        }
+        .site-footer p {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            margin: 4px 0;
+        }
+        .site-footer .contact-email {
+            color: var(--accent-cyan);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        .site-footer .contact-email:hover {
+            color: #fff;
+            text-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+        }
+        .footer-divider {
+            width: 60px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--accent-purple), transparent);
+            margin: 16px auto;
+            border-radius: 10px;
+        }
+
+        /* ============ LANGUAGE TOGGLE LOGIC ============ */
+        body .ar {
+            display: inline;
+        }
+        body .en {
+            display: none;
+        }
+        body.lang-en .ar {
+            display: none;
+        }
+        body.lang-en .en {
+            display: inline;
+        }
+        body.lang-en {
+            direction: ltr;
+            font-family: var(--font-en);
+        }
+        body.lang-en .nav-bar,
+        body.lang-en .content-card,
+        body.lang-en .summary-box,
+        body.lang-en .appstore-summary {
+            text-align: left;
+        }
+        body.lang-en .content-card ul li {
+            padding-right: 0;
+            padding-left: 24px;
+        }
+        body.lang-en .content-card ul li::before {
+            right: auto;
+            left: 0;
+        }
+        body.lang-en .content-card .card-number {
+            right: auto;
+            left: 20px;
+        }
+        /* Keep some elements using their native font */
+        body.lang-en .summary-text {
+            font-family: 'Space Grotesk', monospace;
+        }
+
+        /* ============ RESPONSIVE ============ */
+        @media (max-width: 768px) {
+            .main-wrapper {
+                padding: 12px 14px 40px;
+            }
+            .nav-bar {
+                padding: 10px 16px;
+                border-radius: 30px;
+                gap: 8px;
+                top: 8px;
+            }
+            .nav-logo {
+                font-size: 1rem;
+                gap: 6px;
+            }
+            .nav-logo .logo-icon {
+                width: 30px;
+                height: 30px;
+                border-radius: 9px;
+                font-size: 1rem;
+            }
+            .lang-btn {
+                padding: 6px 13px;
+                font-size: 0.8rem;
+            }
+            .hero h1 {
+                font-size: 1.7rem;
+            }
+            .hero .subtitle {
+                font-size: 0.9rem;
+            }
+            .summary-grid {
+                grid-template-columns: 1fr;
+                gap: 8px;
+            }
+            .content-card {
+                padding: 20px 18px;
+            }
+            .content-card h2 {
+                font-size: 1.15rem;
+            }
+            .content-card .card-number {
+                font-size: 2.5rem;
+                top: 10px;
+                right: 14px;
+            }
+            body.lang-en .content-card .card-number {
+                right: auto;
+                left: 14px;
+            }
+            .appstore-summary {
+                padding: 20px 18px;
+            }
+            .summary-text {
+                font-size: 0.78rem !important;
+                padding: 12px 14px !important;
+            }
+            .nebula {
+                filter: blur(100px);
+                opacity: 0.2;
+            }
+            .floating-orb {
+                display: none;
+            }
+        }
+        @media (max-width: 400px) {
+            .nav-bar {
+                flex-direction: column;
+                align-items: stretch;
+                text-align: center;
+                border-radius: 24px;
+            }
+            .lang-toggle {
+                justify-content: center;
+            }
+            .hero h1 {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body class="lang-ar">
+
+    <!-- ==================== STARFIELD CANVAS ==================== -->
+    <canvas id="starfield" aria-hidden="true"></canvas>
+
+    <!-- ==================== NEBULA GLOWS ==================== -->
+    <div class="nebula nebula-1" aria-hidden="true"></div>
+    <div class="nebula nebula-2" aria-hidden="true"></div>
+    <div class="nebula nebula-3" aria-hidden="true"></div>
+
+    <!-- ==================== FLOATING ORBS ==================== -->
+    <div class="floating-orb orb-1" aria-hidden="true"></div>
+    <div class="floating-orb orb-2" aria-hidden="true"></div>
+    <div class="floating-orb orb-3" aria-hidden="true"></div>
+    <div class="floating-orb orb-4" aria-hidden="true"></div>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <div class="main-wrapper">
+
+        <!-- ========== NAVIGATION ========== -->
+        <nav class="nav-bar">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">💰</span>
+                <span class="ar">رصيدي</span>
+                <span class="en">Rasidi</span>
+            </a>
+            <div class="lang-toggle">
+                <button class="lang-btn ar-btn active" onclick="switchLang('ar')" aria-label="العربية">
+                    🇸🇦 العربية
+                </button>
+                <button class="lang-btn en-btn" onclick="switchLang('en')" aria-label="English">
+                    🇬🇧 English
+                </button>
+            </div>
+        </nav>
+
+        <!-- ========== HERO ========== -->
+        <section class="hero">
+            <span class="hero-badge">
+                <span class="ar">📱 وثيقة رسمية</span>
+                <span class="en">📱 Official Document</span>
+            </span>
+            <h1>
+                <span class="ar">سياسة الخصوصية</span>
+                <span class="en">Privacy Policy</span>
+            </h1>
+            <p class="subtitle">
+                <span class="ar">تطبيق رصيدي — تطبيق إدارة مالية ذكي للجميع</span>
+                <span class="en">Rasidi — Smart Personal Finance Manager for Everyone</span>
+            </p>
+            <span class="app-version">
+                <span class="ar">آخر تحديث: 14 مايو 2026</span>
+                <span class="en">Last Updated: May 14, 2026</span>
+            </span>
+        </section>
+
+        <!-- ========== SUMMARY BOX ========== -->
+        <div class="summary-box">
+            <div class="summary-title">
+                <span class="icon-shield">🛡️</span>
+                <span class="ar">ملخص الخصوصية السريع</span>
+                <span class="en">Quick Privacy Summary</span>
+            </div>
+            <div class="summary-grid">
+                <div class="summary-item">
+                    <span class="s-icon green">✅</span>
+                    <span>
+                        <strong class="ar">بدون تسجيل دخول</strong>
+                        <strong class="en">No Login Required</strong>
+                        <br>
+                        <span class="ar">لا تحتاج لإنشاء حساب أو تسجيل</span>
+                        <span class="en">No account creation or sign-up needed</span>
+                    </span>
+                </div>
+                <div class="summary-item">
+                    <span class="s-icon cyan">💾</span>
+                    <span>
+                        <strong class="ar">تخزين محلي فقط</strong>
+                        <strong class="en">Local Storage Only</strong>
+                        <br>
+                        <span class="ar">جميع البيانات تُحفظ على جهازك</span>
+                        <span class="en">All data is saved on your device</span>
+                    </span>
+                </div>
+                <div class="summary-item">
+                    <span class="s-icon purple">📢</span>
+                    <span>
+                        <strong class="ar">شبكة إعلانات</strong>
+                        <strong class="en">Ad Network</strong>
+                        <br>
+                        <span class="ar">نستخدم Google Mobile Ads</span>
+                        <span class="en">We use Google Mobile Ads</span>
+                    </span>
+                </div>
+                <div class="summary-item">
+                    <span class="s-icon gold">🔒</span>
+                    <span>
+                        <strong class="ar">لا نجمع بيانات شخصية</strong>
+                        <strong class="en">No Personal Data Collected</strong>
+                        <br>
+                        <span class="ar">لا اسم، لا بريد، لا رقم هاتف</span>
+                        <span class="en">No name, email, or phone number</span>
+                    </span>
+                </div>
+                <div class="summary-item">
+                    <span class="s-icon rose">🔗</span>
+                    <span>
+                        <strong class="ar">روابط خارجية</strong>
+                        <strong class="en">External Links</strong>
+                        <br>
+                        <span class="ar">تفتح فقط عند النقر عليها</span>
+                        <span class="en">Only open when clicked</span>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== SECTION 1: INTRODUCTION ========== -->
+        <section class="content-card" id="section-intro">
+            <span class="card-number">01</span>
+            <h2>
+                <span class="ar">١. مقدمة</span>
+                <span class="en">1. Introduction</span>
+            </h2>
+            <p>
+                <span class="ar">مرحباً بك في تطبيق <strong>رصيدي</strong> (Rasidi)! نحن نقدّر خصوصيتك ونلتزم بحماية بياناتك. تطبيق رصيدي هو تطبيق إدارة مالية شخصية يعمل بنظام Flutter على أجهزة Android، وهو مصمم ليكون بسيطاً وآمناً ومجانيّاً للجميع.</span>
+                <span class="en">Welcome to <strong>Rasidi</strong>! We value your privacy and are committed to protecting your data. Rasidi is a personal finance management app built with Flutter for Android devices, designed to be simple, secure, and free for everyone.</span>
+            </p>
+            <p>
+                <span class="ar">تصف سياسة الخصوصية هذه كيفية تعامل التطبيق مع معلوماتك. باستخدامك لتطبيق رصيدي، فإنك توافق على الممارسات الموضحة في هذه السياسة.</span>
+                <span class="en">This Privacy Policy describes how the app handles your information. By using Rasidi, you agree to the practices described in this policy.</span>
+            </p>
+        </section>
+
+        <!-- ========== SECTION 2: WHAT WE COLLECT ========== -->
+        <section class="content-card" id="section-collect">
+            <span class="card-number">02</span>
+            <h2>
+                <span class="ar">٢. ما المعلومات التي نجمعها؟</span>
+                <span class="en">2. What Information Do We Collect?</span>
+            </h2>
+            <p>
+                <span class="ar"><strong>نحن لا نجمع أي معلومات تعريف شخصية.</strong> تطبيق رصيدي لا يتطلب تسجيل الدخول أو إنشاء حساب، ولا يطلب منك أبداً تقديم:</span>
+                <span class="en"><strong>We do not collect any personally identifiable information.</strong> Rasidi does not require login or account creation and never asks you to provide:</span>
+            </p>
+            <ul>
+                <li><span class="ar">الاسم أو اللقب</span><span class="en">Name or surname</span></li>
+                <li><span class="ar">البريد الإلكتروني</span><span class="en">Email address</span></li>
+                <li><span class="ar">رقم الهاتف</span><span class="en">Phone number</span></li>
+                <li><span class="ar">جهات الاتصال</span><span class="en">Contacts</span></li>
+                <li><span class="ar">الموقع الجغرافي</span><span class="en">Location data</span></li>
+                <li><span class="ar">معرّف الجهاز للتطبيق</span><span class="en">Device ID for app functionality</span></li>
+            </ul>
+            <div class="highlight-box">
+                <p style="margin:0;">
+                    <span class="ar">💡 <strong>ملاحظة:</strong> البيانات المالية التي تدخلها (المعاملات، الرصيد، إعدادات التطبيق) تُحفَظ <strong>محلياً على جهازك فقط</strong> باستخدام تقنية <code>SharedPreferences</code>. نحن لا نصل إليها ولا نرسلها إلى أي خادم.</span>
+                    <span class="en">💡 <strong>Note:</strong> The financial data you enter (transactions, balance, app settings) is stored <strong>locally on your device only</strong> using <code>SharedPreferences</code>. We do not access it or send it to any server.</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- ========== SECTION 3: HOW WE USE INFO ========== -->
+        <section class="content-card" id="section-use">
+            <span class="card-number">03</span>
+            <h2>
+                <span class="ar">٣. كيف نستخدم المعلومات؟</span>
+                <span class="en">3. How Do We Use the Information?</span>
+            </h2>
+            <p>
+                <span class="ar">جميع البيانات التي تُدخلها في التطبيق تُستخدم <strong>حصرياً</strong> لتزويدك بوظائف التطبيق على جهازك:</span>
+                <span class="en">All data you enter in the app is used <strong>exclusively</strong> to provide you with the app's functionality on your device:</span>
+            </p>
+            <ul>
+                <li><span class="ar">عرض رصيدك الحالي وتتبع معاملاتك المالية</span><span class="en">Displaying your current balance and tracking your financial transactions</span></li>
+                <li><span class="ar">حفظ تفضيلاتك (المظهر الداكن، إخفاء الرصيد، العملة، مزوّد الذكاء الاصطناعي)</span><span class="en">Saving your preferences (dark mode, hide balance, currency, AI provider)</span></li>
+                <li><span class="ar">تمكين المساعد الذكي المحلي من الرد على استفساراتك</span><span class="en">Enabling the local AI assistant to respond to your queries</span></li>
+                <li><span class="ar">تحسين تجربتك داخل التطبيق</span><span class="en">Improving your in-app experience</span></li>
+            </ul>
+            <p>
+                <span class="ar"><strong>لا نستخدم بياناتك لأي غرض آخر، ولا نشاركها، ولا نبيعها، ولا نرسلها إلى أي خدمة خارجية.</strong></span>
+                <span class="en"><strong>We do not use your data for any other purpose, nor do we share it, sell it, or send it to any external service.</strong></span>
+            </p>
+        </section>
+
+        <!-- ========== SECTION 4: LOCAL STORAGE ========== -->
+        <section class="content-card" id="section-storage">
+            <span class="card-number">04</span>
+            <h2>
+                <span class="ar">٤. التخزين المحلي وبيانات الجهاز</span>
+                <span class="en">4. Local Storage & Device Data</span>
+            </h2>
+            <p>
+                <span class="ar">يستخدم تطبيق رصيدي تقنية <code>SharedPreferences</code> (وهي جزء من إطار عمل Flutter) لتخزين البيانات التالية <strong>محلياً على جهازك فقط</strong>:</span>
+                <span class="en">Rasidi uses <code>SharedPreferences</code> (part of the Flutter framework) to store the following data <strong>locally on your device only</strong>:</span>
+            </p>
+            <ul>
+                <li>
+                    <span class="ar"><strong>المعاملات المالية:</strong> المبلغ، العنوان، التاريخ، أيقونة الفئة، ونوع المعاملة (دخل / مصروف)</span>
+                    <span class="en"><strong>Financial transactions:</strong> amount, title, date, category icon, and transaction type (income/expense)</span>
+                </li>
+                <li>
+                    <span class="ar"><strong>إعدادات التطبيق:</strong> الوضع الداكن، إخفاء الرصيد، تأكيد الحذف، العملة المختارة، وإعدادات مزوّد الذكاء الاصطناعي</span>
+                    <span class="en"><strong>App settings:</strong> dark mode, hide balance, delete confirmation, selected currency, and AI provider setting</span>
+                </li>
+                <li>
+                    <span class="ar"><strong>سجل محادثات المساعد الذكي:</strong> يتم تخزينه محلياً للمراجعة الشخصية فقط</span>
+                    <span class="en"><strong>AI assistant chat history:</strong> stored locally for personal review only</span>
+                </li>
+            </ul>
+            <div class="highlight-box">
+                <p style="margin:0;">
+                    <span class="ar">🔐 <strong>حقيقة مهمة:</strong> المساعد الذكي داخل التطبيق يعمل <strong>محلياً بالكامل على جهازك</strong>. لا نستخدم أي خادم ذكاء اصطناعي عن بُعد أو واجهة سحابية خلفية للمساعد. سجل المحادثات يبقى على جهازك فقط.</span>
+                    <span class="en">🔐 <strong>Important fact:</strong> The in-app AI assistant runs <strong>entirely locally on your device</strong>. We do not use any remote AI server or cloud backend for the assistant. Chat history remains on your device only.</span>
+                </p>
+            </div>
+            <p>
+                <span class="ar">إذا قمت بحذف التطبيق أو مسح بيانات التطبيق من إعدادات الجهاز، فسيتم حذف جميع هذه البيانات نهائياً.</span>
+                <span class="en">If you uninstall the app or clear the app data from your device settings, all this data will be permanently deleted.</span>
+            </p>
+        </section>
+
+        <!-- ========== SECTION 5: ADS & THIRD PARTY ========== -->
+        <section class="content-card" id="section-ads">
+            <span class="card-number">05</span>
+            <h2>
+                <span class="ar">٥. الإعلانات والخدمات الخارجية</span>
+                <span class="en">5. Ads & Third-Party Services</span>
+            </h2>
+            <p>
+                <span class="ar">يستخدم تطبيق رصيدي <strong>Google Mobile Ads SDK</strong> لعرض الإعلانات داخل التطبيق (بأنواع: بانر، بينية، ومكافأة).</span>
+                <span class="en">Rasidi uses the <strong>Google Mobile Ads SDK</strong> to display in-app advertisements (types: banner, interstitial, and rewarded).</span>
+            </p>
+            <p>
+                <span class="ar">قد تقوم Google Ads بجمع <strong>معرّفات إعلانية غير شخصية</strong> أو بيانات استخدام وفقاً لسياسات Google Ads الخاصة. هذه البيانات تُستخدم لتحسين استهداف الإعلانات وقياس أدائها. لمزيد من التفاصيل، يُرجى مراجعة:</span>
+                <span class="en">Google Ads may collect <strong>non-personal advertising identifiers</strong> or usage data in accordance with Google Ads policies. This data is used to improve ad targeting and measure performance. For more details, please review:</span>
+            </p>
+            <ul>
+                <li>
+                    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" style="color:var(--accent-cyan);">
+                        <span class="ar">سياسة خصوصية Google</span>
+                        <span class="en">Google Privacy Policy</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://support.google.com/googleplay/android-developer/answer/9857753" target="_blank" rel="noopener noreferrer" style="color:var(--accent-cyan);">
+                        <span class="ar">سياسة استخدام بيانات الإعلانات من Google</span>
+                        <span class="en">Google Ads Data Usage Policy</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="highlight-box warning">
+                <p style="margin:0;">
+                    <span class="ar">⚠️ <strong>تنبيه:</strong> تطبيق رصيدي <strong>لا يرسل بياناتك المالية أو سجل محادثاتك إلى Google Ads أو أي شبكة إعلانية.</strong> بياناتك المالية الخاصة تبقى منفصلة تماماً عن نظام الإعلانات.</span>
+                    <span class="en">⚠️ <strong>Notice:</strong> Rasidi <strong>does not send your financial data or chat history to Google Ads or any ad network.</strong> Your private financial data remains completely separate from the advertising system.</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- ========== SECTION 6: EXTERNAL LINKS ========== -->
+        <section class="content-card" id="section-links">
+            <span class="card-number">06</span>
+            <h2>
+                <span class="ar">٦. الروابط الخارجية</span>
+                <span class="en">6. External Links</span>
+            </h2>
+            <p>
+                <span class="ar">يحتوي قسم <strong>الدليل الاستثماري</strong> داخل التطبيق على روابط لمواقع خارجية تهدف إلى مساعدتك في التخطيط المالي والادخار. يستخدم التطبيق حزمة <code>url_launcher</code> لفتح هذه الروابط في متصفح جهازك.</span>
+                <span class="en">The <strong>Investment Guide</strong> section within the app contains links to external websites aimed at helping you with financial planning and saving. The app uses the <code>url_launcher</code> package to open these links in your device's browser.</span>
+            </p>
+            <p>
+                <span class="ar"><strong>نحن لا نتحكم في محتوى أو سياسات الخصوصية لهذه المواقع الخارجية.</strong> ننصحك بمراجعة سياسة الخصوصية لكل موقع تزوره. تطبيق رصيدي يفتح الرابط فقط عندما تنقر عليه بنفسك؛ لا يتم فتح أي روابط تلقائياً.</span>
+                <span class="en"><strong>We do not control the content or privacy policies of these external websites.</strong> We recommend reviewing the privacy policy of each site you visit. Rasidi only opens the link when you click it yourself; no links are opened automatically.</span>
+            </p>
+        </section>
+
+        <!-- ========== SECTION 7: SECURITY ========== -->
+        <section class="content-card" id="section-security">
+            <span class="card-number">07</span>
+            <h2>
+                <span class="ar">٧. الأمان</span>
+                <span class="en">7. Security</span>
+            </h2>
+            <p>
+                <span class="ar">نحن نأخذ أمان بياناتك على محمل الجد. نظراً لأن جميع بياناتك تُخزَّن محلياً على جهازك ولا تُرسل إلى أي خادم، فإن الخطر الرئيسي يقع على مستوى جهازك الشخصي. نوصي بما يلي:</span>
+                <span class="en">We take the security of your data seriously. Since all your data is stored locally on your device and not sent to any server, the primary risk lies at your personal device level. We recommend:</span>
+            </p>
+            <ul>
+                <li><span class="ar">الحفاظ على تحديث نظام تشغيل جهازك</span><span class="en">Keeping your device's operating system up to date</span></li>
+                <li><span class="ar">استخدام قفل شاشة آمن على هاتفك</span><span class="en">Using a secure screen lock on your phone</span></li>
+                <li><span class="ar">تحميل التطبيقات فقط من متاجر رسمية مثل Google Play</span><span class="en">Downloading apps only from official stores like Google Play</span></li>
+            </ul>
+            <p>
+                <span class="ar">التطبيق مبني باستخدام إطار عمل Flutter ولا يتضمن أي اتصالات خادم خلفي (باستثناء اتصالات Google Ads SDK).</span>
+                <span class="en">The app is built using the Flutter framework and does not include any backend server connections (except for Google Ads SDK connections).</span>
+            </p>
+        </section>
+
+        <!-- ========== SECTION 8: CHILDREN'S PRIVACY ========== -->
+        <section class="content-card" id="section-children">
+            <span class="card-number">08</span>
+            <h2>
+                <span class="ar">٨. خصوصية الأطفال</span>
+                <span class="en">8. Children's Privacy</span>
+            </h2>
+            <p>
+                <span class="ar">تطبيق رصيدي <strong>لا يستهدف الأطفال دون سن 13 عاماً</strong>. نحن لا نجمع عن قصد أي معلومات شخصية من الأطفال. إذا كنت والداً أو وصياً وتعتقد أن طفلك قد قدّم معلومات شخصية عبر التطبيق، فيرجى الاتصال بنا فوراً وسنتخذ الإجراء المناسب.</span>
+                <span class="en">Rasidi <strong>does not target children under the age of 13</strong>. We do not knowingly collect any personal information from children. If you are a parent or guardian and believe your child has provided personal information through the app, please contact us immediately and we will take appropriate action.</span>
+            </p>
+        </section>
+
+        <!-- ========== SECTION 9: YOUR RIGHTS ========== -->
+        <section class="content-card" id="section-rights">
+            <span class="card-number">09</span>
+            <h2>
+                <span class="ar">٩. حقوقك</span>
+                <span class="en">9. Your Rights</span>
+            </h2>
+            <p>
+                <span class="ar">نظراً لأن جميع بياناتك تُخزَّن محلياً على جهازك، فأنت تتحكم تحكّماً كاملاً بها. يحق لك:</span>
+                <span class="en">Since all your data is stored locally on your device, you have full control over it. You have the right to:</span>
+            </p>
+            <ul>
+                <li><span class="ar"><strong>الوصول:</strong> جميع بياناتك متاحة لك داخل التطبيق في أي وقت</span><span class="en"><strong>Access:</strong> All your data is available to you within the app at any time</span></li>
+                <li><span class="ar"><strong>الحذف:</strong> يمكنك حذف أي معاملة أو مسح جميع البيانات من داخل التطبيق أو عبر إعدادات الجهاز</span><span class="en"><strong>Deletion:</strong> You can delete any transaction or clear all data from within the app or via device settings</span></li>
+                <li><span class="ar"><strong>التحكم:</strong> أنت تختار ما تدخله من بيانات وما تحذفه</span><span class="en"><strong>Control:</strong> You choose what data to enter and what to delete</span></li>
+                <li><span class="ar"><strong>الشفافية:</strong> نوضّح بالكامل كيفية عمل التطبيق في هذه السياسة</span><span class="en"><strong>Transparency:</strong> We fully explain how the app works in this policy</span></li>
+            </ul>
+        </section>
+
+        <!-- ========== SECTION 10: CHANGES ========== -->
+        <section class="content-card" id="section-changes">
+            <span class="card-number">10</span>
+            <h2>
+                <span class="ar">١٠. التغييرات على هذه السياسة</span>
+                <span class="en">10. Changes to This Policy</span>
+            </h2>
+            <p>
+                <span class="ar">قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر. عند إجراء تغييرات، سنقوم بتحديث تاريخ "آخر تحديث" في أعلى هذه الصفحة. ننصحك بمراجعة هذه السياسة بشكل دوري. استمرارك في استخدام التطبيق بعد نشر التغييرات يُعتبر موافقة منك على السياسة المحدّثة.</span>
+                <span class="en">We may update this Privacy Policy from time to time. When we make changes, we will update the "Last Updated" date at the top of this page. We recommend reviewing this policy periodically. Your continued use of the app after changes are posted constitutes your acceptance of the updated policy.</span>
+            </p>
+        </section>
+
+        <!-- ========== SECTION 11: CONTACT ========== -->
+        <section class="content-card" id="section-contact">
+            <span class="card-number">11</span>
+            <h2>
+                <span class="ar">١١. معلومات الاتصال</span>
+                <span class="en">11. Contact Information</span>
+            </h2>
+            <p>
+                <span class="ar">إذا كانت لديك أي أسئلة أو استفسارات حول سياسة الخصوصية هذه أو ممارسات تطبيق رصيدي، فنحن نرحّب بتواصلك معنا:</span>
+                <span class="en">If you have any questions or concerns about this Privacy Policy or Rasidi's practices, we welcome you to contact us:</span>
+            </p>
+            <div class="highlight-box">
+                <p style="margin:0;">
+                    <span class="ar">📧 <strong>البريد الإلكتروني:</strong> <a href="mailto: ma12rawano@gmail.com" style="color:var(--accent-cyan);">ma12rawano@gmail.com</a></span>
+                    <span class="en">📧 <strong>Email:</strong> <a href="mailto: ma12rawano@gmail.com" style="color:var(--accent-cyan);">ma12rawano@gmail.com</a></span>
+                </p>
+            </div>
+            <p>
+                <span class="ar">نسعى للرد على جميع الاستفسارات خلال ٣-٥ أيام عمل.</span>
+                <span class="en">We strive to respond to all inquiries within 3-5 business days.</span>
+            </p>
+        </section>
+
+        <!-- ========== APP STORE SUMMARY ========== -->
+        <section class="appstore-summary" id="section-appstore">
+            <span class="store-badge">
+                <span class="ar">📋 لقائمة متجر التطبيقات</span>
+                <span class="en">📋 For App Store Listing</span>
+            </span>
+            <h2>
+                <span class="ar">ملخص سياسة الخصوصية — نسخة مختصرة للمتجر</span>
+                <span class="en">Privacy Policy Summary — Short Version for Store Listing</span>
+            </h2>
+            <div class="summary-text">
+                <span class="ar">تطبيق رصيدي هو تطبيق إدارة مالية شخصية لا يتطلب تسجيل الدخول ولا يجمع أي معلومات تعريف شخصية (مثل الاسم أو البريد الإلكتروني أو رقم الهاتف أو الموقع). جميع البيانات المالية وسجل المحادثات مع المساعد الذكي تُخزَّن محلياً على جهاز المستخدم باستخدام SharedPreferences ولا تُرسل إلى أي خادم خارجي. يحتوي التطبيق على إعلانات من Google Mobile Ads والتي قد تجمع معرّفات إعلانية غير شخصية وفقاً لسياسات Google. يحتوي قسم الدليل الاستثماري على روابط خارجية تُفتح في متصفح المستخدم عند النقر عليها فقط. لا نشارك بيانات المستخدمين أو نبيعها لأي طرف ثالث.</span>
+                <span class="en">Rasidi is a personal finance management app that does not require login and does not collect any personally identifiable information (such as name, email, phone number, or location). All financial data and AI assistant chat history are stored locally on the user's device using SharedPreferences and are not sent to any external server. The app contains Google Mobile Ads which may collect non-personal advertising identifiers in accordance with Google's policies. The Investment Guide section contains external links that open in the user's browser only when clicked. We do not share or sell user data to any third party.</span>
+            </div>
+        </section>
+
+        <!-- ========== FOOTER ========== -->
+        <footer class="site-footer">
+            <div class="footer-divider"></div>
+            <div class="footer-bilingual">
+                <p>
+                    <span class="ar">📱 <strong>تطبيق رصيدي</strong> — تطبيق Flutter لإدارة المالية الشخصية على أندرويد</span>
+                    <span class="en">📱 <strong>Rasidi</strong> — A Flutter Personal Finance App for Android</span>
+                </p>
+                <p>
+                    <span class="ar">🛡️ خصوصيتك تهمنا. إذا كان لديك أي سؤال حول الخصوصية، تواصل معنا:</span>
+                    <span class="en">🛡️ Your privacy matters to us. For any privacy questions, contact us:</span>
+                </p>
+                <p>
+                    <a href="mailto: ma12rawano@gmail.com" class="contact-email">ma12rawano@gmail.com</a>
+                </p>
+                <p style="margin-top:12px;font-size:0.78rem;color:var(--text-muted);">
+                    <span class="ar">© 2026 تطبيق رصيدي. جميع الحقوق محفوظة. | مبني باستخدام Flutter • SharedPreferences • Google Mobile Ads • url_launcher</span>
+                    <span class="en">© 2026 Rasidi App. All rights reserved. | Built with Flutter • SharedPreferences • Google Mobile Ads • url_launcher</span>
+                </p>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script>
+        // ============ STARFIELD CANVAS ANIMATION ============
+        (function() {
+            const canvas = document.getElementById('starfield');
+            const ctx = canvas.getContext('2d');
+            let stars = [];
+            let shootingStars = [];
+            const STAR_COUNT = 280;
+            const SHOOTING_STAR_INTERVAL = 4000; // ms between shooting stars
+
+            function resizeCanvas() {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+            }
+            resizeCanvas();
+            window.addEventListener('resize', () => {
+                resizeCanvas();
+                initStars();
+            });
+
+            function initStars() {
+                stars = [];
+                for (let i = 0; i < STAR_COUNT; i++) {
+                    stars.push({
+                        x: Math.random() * canvas.width,
+                        y: Math.random() * canvas.height,
+                        radius: Math.random() * 2.2 + 0.4,
+                        baseAlpha: Math.random() * 0.7 + 0.3,
+                        alpha: 0,
+                        twinkleSpeed: Math.random() * 0.02 + 0.005,
+                        twinkleOffset: Math.random() * Math.PI * 2,
+                        color: Math.random() < 0.12 ?
+                            `hsl(${Math.random() * 30 + 190}, 90%, ${Math.random() * 40 + 60}%)` // cyan/blue tint
+                            :
+                            Math.random() < 0.08 ?
+                            `hsl(${Math.random() * 20 + 260}, 70%, ${Math.random() * 30 + 70}%)` // purple tint
+                            :
+                            'rgba(255,255,255,1)', // white
+                    });
+                }
+                stars.sort((a, b) => a.radius - b.radius);
+            }
+            initStars();
+
+            function spawnShootingStar() {
+                const startX = Math.random() * canvas.width * 0.8;
+                const startY = Math.random() * canvas.height * 0.5;
+                const length = Math.random() * 120 + 60;
+                const angle = Math.random() * 0.6 + 0.2; // shallow angle
+                const speed = Math.random() * 8 + 6;
+                shootingStars.push({
+                    x: startX,
+                    y: startY,
+                    length: length,
+                    angle: angle,
+                    speed: speed,
+                    life: 1.0,
+                    decay: Math.random() * 0.015 + 0.012,
+                    trail: [],
+                });
+            }
+
+            function updateShootingStars() {
+                for (let i = shootingStars.length - 1; i >= 0; i--) {
+                    const ss = shootingStars[i];
+                    ss.x += Math.cos(ss.angle) * ss.speed;
+                    ss.y += Math.sin(ss.angle) * ss.speed;
+                    ss.trail.push({ x: ss.x, y: ss.y, life: ss.life });
+                    if (ss.trail.length > 30) ss.trail.shift();
+                    ss.life -= ss.decay;
+                    if (ss.life <= 0 || ss.x > canvas.width + 50 || ss.y > canvas.height + 50) {
+                        shootingStars.splice(i, 1);
+                    }
+                }
+            }
+
+            function drawStars(time) {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+                // Draw static twinkling stars
+                for (const star of stars) {
+                    star.alpha = star.baseAlpha + Math.sin(time * star.twinkleSpeed + star.twinkleOffset) * 0.3;
+                    star.alpha = Math.max(0.1, Math.min(1, star.alpha));
+
+                    ctx.beginPath();
+                    ctx.arc(star.x, star.y, star.radius, 0, Math.PI * 2);
+                    if (star.color.startsWith('rgba')) {
+                        ctx.fillStyle = star.color.replace('1)', `${star.alpha})`);
+                    } else {
+                        ctx.fillStyle = star.color;
+                        ctx.globalAlpha = star.alpha;
+                    }
+                    ctx.fill();
+                    ctx.globalAlpha = 1;
+
+                    // Glow for larger stars
+                    if (star.radius > 1.6) {
+                        ctx.beginPath();
+                        ctx.arc(star.x, star.y, star.radius * 3, 0, Math.PI * 2);
+                        const glowGradient = ctx.createRadialGradient(star.x, star.y, star.radius * 0.5, star.x, star.y,
+                            star.radius * 3);
+                        glowGradient.addColorStop(0, star.color.startsWith('rgba') ?
+                            star.color.replace('1)', `${star.alpha * 0.5})`) :
+                            `rgba(180,210,255,${star.alpha * 0.35})`);
+                        glowGradient.addColorStop(1, 'rgba(0,0,0,0)');
+                        ctx.fillStyle = glowGradient;
+                        ctx.fill();
+                    }
+                }
+
+                // Draw shooting stars
+                for (const ss of shootingStars) {
+                    // Draw trail
+                    for (let i = 0; i < ss.trail.length; i++) {
+                        const t = ss.trail[i];
+                        const trailAlpha = (i / ss.trail.length) * ss.life * 0.8;
+                        const trailRadius = (i / ss.trail.length) * 2.5;
+                        ctx.beginPath();
+                        ctx.arc(t.x, t.y, trailRadius, 0, Math.PI * 2);
+                        ctx.fillStyle = `rgba(255,255,255,${trailAlpha})`;
+                        ctx.fill();
+                    }
+                    // Draw head
+                    ctx.beginPath();
+                    ctx.arc(ss.x, ss.y, 2.5, 0, Math.PI * 2);
+                    const headGradient = ctx.createRadialGradient(ss.x, ss.y, 0, ss.x, ss.y, 10);
+                    headGradient.addColorStop(0, `rgba(255,255,255,${ss.life})`);
+                    headGradient.addColorStop(0.4, `rgba(200,230,255,${ss.life * 0.6})`);
+                    headGradient.addColorStop(1, 'rgba(0,0,0,0)');
+                    ctx.fillStyle = headGradient;
+                    ctx.fill();
+                }
+            }
+
+            let lastShootingStarTime = 0;
+            let animationId;
+
+            function animate(timestamp) {
+                if (!lastShootingStarTime) lastShootingStarTime = timestamp;
+                if (timestamp - lastShootingStarTime > SHOOTING_STAR_INTERVAL + Math.random() * 3000) {
+                    spawnShootingStar();
+                    lastShootingStarTime = timestamp;
+                }
+                updateShootingStars();
+                drawStars(timestamp);
+                animationId = requestAnimationFrame(animate);
+            }
+
+            animationId = requestAnimationFrame(animate);
+
+            // Handle page visibility to save resources
+            document.addEventListener('visibilitychange', () => {
+                if (document.hidden) {
+                    cancelAnimationFrame(animationId);
+                } else {
+                    lastShootingStarTime = performance.now();
+                    animationId = requestAnimationFrame(animate);
+                }
+            });
+        })();
+
+        // ============ LANGUAGE SWITCHING ============
+        function switchLang(lang) {
+            const body = document.body;
+            const arBtn = document.querySelector('.ar-btn');
+            const enBtn = document.querySelector('.en-btn');
+
+            if (lang === 'en') {
+                body.classList.add('lang-en');
+                body.classList.remove('lang-ar');
+                body.setAttribute('dir', 'ltr');
+                body.setAttribute('lang', 'en');
+                arBtn.classList.remove('active');
+                enBtn.classList.add('active');
+                // Update HTML lang
+                document.documentElement.setAttribute('lang', 'en');
+                document.documentElement.setAttribute('dir', 'ltr');
+            } else {
+                body.classList.remove('lang-en');
+                body.classList.add('lang-ar');
+                body.setAttribute('dir', 'rtl');
+                body.setAttribute('lang', 'ar');
+                arBtn.classList.add('active');
+                enBtn.classList.remove('active');
+                document.documentElement.setAttribute('lang', 'ar');
+                document.documentElement.setAttribute('dir', 'rtl');
+            }
+
+            // Save preference
+            try {
+                localStorage.setItem('rasidi-privacy-lang', lang);
+            } catch (e) { /* ignore */ }
+        }
+
+        // Load saved language preference
+        (function() {
+            try {
+                const savedLang = localStorage.getItem('rasidi-privacy-lang');
+                if (savedLang === 'en') {
+                    switchLang('en');
+                }
+            } catch (e) { /* ignore */ }
+        })();
+
+        // ============ SMOOTH SCROLL FOR NAV ITEMS (if any anchor links) ============
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href === '#') return;
+                const target = document.querySelector(href);
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // ============ INTERSECTION OBSERVER FOR CARDS (re-trigger animation) ============
+        const observerOptions = { threshold: 0.15, rootMargin: '0px 0px -40px 0px' };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.content-card, .summary-box, .appstore-summary').forEach(el => {
+            observer.observe(el);
+        });
+
+        console.log('%c🚀 رصيدي | Rasidi %cPrivacy Policy Page Ready',
+            'font-size:1.3rem;font-weight:bold;color:#00d4ff;',
+            'color:#b0b8cc;');
+        console.log('%c🌌 Designed with a space theme — because your privacy deserves a cosmic level of protection.',
+            'color:#a855f7;font-style:italic;');
+    </script>
+</body>
+</html>
